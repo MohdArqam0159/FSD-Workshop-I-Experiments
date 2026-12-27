@@ -1,0 +1,9 @@
+{
+  "name": "experiment-02-file-crud",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  }
+}
