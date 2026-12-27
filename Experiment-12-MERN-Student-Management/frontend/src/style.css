@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6f8; color: #202833; }
+main { max-width: 900px; margin: 40px auto; padding: 24px; background: white; border-radius: 12px; }
+h1, h2 { color: #173b63; }
+.student-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+input, button { padding: 11px; border: 1px solid #ccd3dc; border-radius: 6px; font-size: 15px; }
+button { background: #185abd; color: white; border: 0; cursor: pointer; }
+li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #e5e8ec; }
+.delete { background: #b42318; }
+@media (max-width: 600px) { main { margin: 12px; padding: 16px; } li { align-items: flex-start; flex-direction: column; } }
