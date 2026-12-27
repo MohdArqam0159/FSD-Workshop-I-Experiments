@@ -1,0 +1,9 @@
+{
+  "name": "experiment-05-routing",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
